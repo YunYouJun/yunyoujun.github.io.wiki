@@ -1,0 +1,1 @@
+在语雀自断手足的[定价策略](https://www.yuque.com/docs/share/26348e63-d6f2-464c-889c-2af952f1144d#I4RNV)后，我决定使用 GitHub Repo 的 Wiki 来进行笔记管理。
