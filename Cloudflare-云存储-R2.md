@@ -9,3 +9,7 @@ Cloudflare 的云存储名为 [R2](https://blog.cloudflare.com/zh-cn/r2-ga-zh-cn
 - B 类操作 1000 万次/月
 
 在上传之前，需要安装 [Wrangler CLI](https://dash.cloudflare.com/ecac80638e001ece1b79584ffef5e65a/r2/cli?from=overview)。
+
+## R2 with worker 
+
+- [Use R2 from workers](https://developers.cloudflare.com/r2/data-access/workers-api/workers-api-usage/)
